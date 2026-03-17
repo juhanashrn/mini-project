@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'DM Sans', sans-serif;
+
+  /* PREGOO Brand Palette */
+  --background: 0 0% 98%;          /* #FAFAFA Very light */
+  --foreground: 0 0% 9%;           /* #171717 Almost black */
+
+  --card: 0 0% 100%;               /* #FFFFFF White */
+  --card-foreground: 0 0% 9%;
+  --card-border: 0 20% 95%;        /* Soft rose-tinted border */
+
+  /* Primary = Coral #EB7575 */
+  --primary: 0 75% 69%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary = Sage #D6DFC2 */
+  --secondary: 78 25% 82%;
+  --secondary-foreground: 0 0% 20%;
+
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;    /* #BDBDBD Gray */
+
+  --accent: 78 25% 88%;            /* Light sage tint */
+  --accent-foreground: 0 75% 60%;  /* Darker coral */
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 0 15% 91%;
+  --input: 0 15% 91%;
+  --ring: 0 75% 69%;               /* Coral ring */
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary selection:text-white;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-medium tracking-tight;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

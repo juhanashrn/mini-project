@@ -1,0 +1,132 @@
+# Final Prompt for Replit AI – UI Improvements, Responsiveness, and Feature Enhancements
+
+Update the existing web application according to the following requirements.
+
+## Important Constraints
+
+* Modify **frontend layout, responsiveness, and navigation behavior** as required.
+* **Backend logic should remain unchanged unless absolutely necessary** to support the frontend changes.
+* If backend changes are required, update **only the minimal logic needed**, without changing the database structure or API architecture.
+
+---
+
+# 1. Homepage – Report Navigation
+
+In the **Homepage Recent Reports section**:
+
+* Each report card or list item must be **clickable**.
+* When a user clicks a report:
+
+  * Navigate to the **Report Page**.
+  * Automatically load the **selected report details**.
+* Use the **existing report data source**.
+
+---
+
+# 2. Report Page – Layout and Responsiveness
+
+The **Report Details page** and **New Hardware Record page** currently have layout issues where the content becomes wider than the screen.
+
+### Fix the layout so that:
+
+* The report page **never exceeds the screen width**.
+* Prevent **horizontal overflow**.
+* Ensure the page works correctly on:
+
+  * Mobile
+  * Tablet
+  * Desktop
+
+### Layout Improvements
+
+* Wrap the report content inside a **max-width centered container**.
+* Use **responsive grid or flex layouts**.
+* Metrics cards such as:
+
+  * Pressure
+  * Heart Rate
+  * Temperature
+  * Oxygen Level
+
+should adapt as follows:
+
+* Desktop → **two-column layout**
+* Tablet → **two-column or single-column layout**
+* Mobile → **single-column stacked layout**
+
+Ensure **all metric cards remain within the container width** and resize properly.
+
+### Constraints
+
+* Do **not modify existing report data logic**.
+* Do **not change API endpoints or backend processing unless required**.
+* Adjust **CSS and layout structure only** where possible.
+
+---
+
+# 3. Global Application Responsiveness
+
+Ensure the **entire application is responsive**, including:
+
+* Homepage
+* Report Page
+* Daily Journal
+* Profile Page
+
+### Responsiveness Rules
+
+* Cards should **stack vertically on smaller screens**.
+* Graphs should **resize within the container**.
+* Text content should **wrap properly instead of overflowing**.
+* Maintain **consistent spacing and alignment** across screen sizes.
+
+---
+
+# 4. Daily Journal – Past Entries Feature
+
+The **Past Entries section currently shows truncated preview text**, which prevents users from reading the full journal entry.
+
+### Required Update
+
+Each past entry card should be **clickable**.
+
+When clicked, the user should be able to **view the full journal entry**, including:
+
+* Entry date
+* Severity level
+* Full "How are you feeling" text
+* Full "Additional Notes" text
+
+### Display Options
+
+Implement one of the following solutions:
+
+**Recommended Solution – Modal View**
+
+* Clicking an entry opens a **popup modal**.
+* The modal displays the **complete journal entry content**.
+
+Alternative options:
+
+* Expandable cards
+* Separate entry view page
+
+### UI Requirements
+
+* Maintain the **existing card style** for past entries.
+* Ensure the feature works **smoothly on mobile and tablet devices**.
+* Prevent layout overflow when displaying long journal entries.
+
+### Constraints
+
+* Do **not change the database schema**.
+* Do **not modify the journal saving logic**.
+* Only add the ability to **view the full stored journal content**.
+
+---
+
+# Final Objective
+
+Implement the above improvements while maintaining the **current functionality of the application**.
+
+Only update backend logic **if it is strictly necessary** to support the new frontend behavior, and keep those changes minimal.

@@ -1,0 +1,286 @@
+# Final Master Prompt for Replit AI – UI, Hardware Integration, Real-Time Data & Smart Monitoring
+
+Update the existing web application with **UI improvements, real-time hardware integration, and intelligent health monitoring**.
+
+---
+
+## 🔒 Important Constraints
+
+* Do **NOT break existing authentication, database, or UI**
+* Modify backend **ONLY where required for sensor integration**
+* Keep backend changes **minimal and modular**
+* Do **NOT rewrite the entire system**
+
+---
+
+# 1. Popup Notifications (Center)
+
+* Show popups (Welcome Back, Alerts) in:
+
+  * **Center of the screen (vertical + horizontal)**
+* Add:
+
+  * Background blur/dim overlay
+  * Auto-dismiss OR close button
+
+---
+
+# 2. Homepage Branding
+
+### Logo
+
+* Replace the **blue dot** with:
+
+  * Circular logo placeholder
+  * Same size and position
+
+### Product Name
+
+* Add:
+  **PREGOO**
+* Place:
+
+  * Below the logo
+* Style:
+
+  * Center aligned
+  * Clean and prominent
+
+---
+
+# 3. Authentication Page (Login / Signup)
+
+* Add **PREGOO** at:
+
+  * **Top-left corner**
+
+* Position:
+
+  * Login/Signup section **below or beside the product name**
+
+* Ensure:
+
+  * Fully responsive layout
+
+---
+
+# 4. Report Navigation
+
+* Make all report cards **clickable**
+* On click:
+
+  * Open **Report Page**
+  * Load **selected report data**
+
+---
+
+# 5. Report Page – Layout Fix & Responsiveness
+
+### Fix:
+
+* Prevent horizontal overflow
+* Ensure layout fits within screen
+
+### Use:
+
+* max-width container
+* responsive grid / flex layout
+
+### Layout Behavior:
+
+* Desktop → 2 columns
+* Tablet → 1–2 columns
+* Mobile → stacked layout
+
+---
+
+# 6. Report Variables
+
+### Mother Health:
+
+* Temperature
+* Heart Rate
+
+### Baby Health:
+
+* Fetal Movement
+
+---
+
+# 7. Hardware Integration (IMPORTANT)
+
+## Arduino Output Format:
+
+```
+Temperature: 23.95 C
+Pulse Value: 50
+Accel: -336 -9832 -12900
+Gyro: 272 295 -26
+```
+
+---
+
+## Backend Processing
+
+### Parse Arduino Data into JSON:
+
+```json
+{
+  "temperature": 23.95,
+  "heartRate": 50,
+  "movement": "derived from accel/gyro"
+}
+```
+
+---
+
+### Movement Detection Logic:
+
+* Use MPU6050 values:
+
+  * If acceleration change is significant → movement = 1
+  * Else → movement = 0
+
+---
+
+## Backend Endpoints
+
+### POST /api/sensor-data
+
+* Receives sensor data
+
+### GET /api/sensor-data/latest
+
+* Returns latest sensor values
+
+---
+
+## Data Flow
+
+```
+Sensors → Arduino → Serial/WiFi → Backend → Frontend
+```
+
+---
+
+# 8. Add Record Flow
+
+When user clicks **Add Record**:
+
+* Call:
+
+```
+GET /api/sensor-data/latest
+```
+
+* Populate fields:
+
+  * Temperature
+  * Heart Rate
+  * Fetal Movement
+
+---
+
+# 9. Save Record
+
+On clicking **Save**:
+
+* Store:
+
+  * Sensor values
+  * Timestamp
+  * User ID
+
+* Save as **fixed historical record**
+
+---
+
+# 10. Real-Time vs Past Data
+
+### New Record:
+
+* Live sensor values
+* Optional auto-refresh (2–5 sec polling)
+
+### Past Records:
+
+* Fixed stored values
+* No updates or recalculation
+
+---
+
+# 11. Warning System (High & Low Detection)
+
+### Normal Ranges:
+
+| Metric      | Range       |
+| ----------- | ----------- |
+| Temperature | 36.5–37.5°C |
+| Heart Rate  | 60–100 bpm  |
+
+---
+
+## If abnormal:
+
+### Show Warning:
+
+* ⚠️ High / Low Temperature
+* ⚠️ High / Low Heart Rate
+* ⚠️ Low or No Fetal Movement
+
+---
+
+### UI Behavior:
+
+* Highlight affected card
+* Use colors:
+
+  * Red → High / Critical
+  * Blue → Low
+* Display clear message:
+
+  * "Above Normal"
+  * "Below Normal"
+
+---
+
+# 12. Daily Journal – Past Entries Fix
+
+* Make past entries **clickable**
+* On click:
+
+  * Open **modal**
+  * Show full content:
+
+    * Date
+    * Severity
+    * Full text
+    * Notes
+
+---
+
+# 13. Global Responsiveness
+
+Ensure full responsiveness across:
+
+* Mobile
+* Tablet
+* Desktop
+
+### Rules:
+
+* Stack cards on smaller screens
+* No horizontal overflow
+* Maintain proper spacing
+
+---
+
+# 🎯 Final Goal
+
+* Display **real-time sensor data**
+* Add Record shows **live hardware values**
+* Save stores **history records**
+* Detect abnormal values and show warnings
+* Maintain clean architecture:
+
+  **Hardware → Backend → Frontend**

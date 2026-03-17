@@ -1,0 +1,10 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K5:39:41 PM [express] serving on port 5000
+5:41:23 PM [express] POST /api/auth/login 200 in 3ms :: {"name":"Test User","email":"hello@example.com","password":"dsagdfg","id":1,"age":null,"phone":null,"emergencyContact":null}
+5:41:26 PM [express] GET /api/reports 304 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null}]
+5:41:49 PM [express] GET /api/sensor-data/latest 200 in 1ms :: {"temperature":36.8,"heartRate":75,"movement":1,"timestamp":"2026-03-17T17:39:40.667Z"}
+5:42:22 PM [express] GET /api/journals 200 in 0ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-17T17:39:40.660Z"}]
+5:42:55 PM [express] POST /api/chat 200 in 2748ms :: {"reply":"Eating a balanced diet during pregnancy is so important for both you and your little one! Here are some food groups to focus on:\n\n1. **Fruits and Vegetables**: Aim for a colorful variety to get essential vitamins and minerals.\n\n2. **Whole Grains**: Foods like brown rice, oatmeal, and whole-grain bread provide energy and fiber.\n\n3. **Protein**: Include lean meats, poultry, fish (be mindful of types to avoid high mercury), eggs, beans, and nuts for healthy growth.\n\n4. **Dairy**: Milk, yogurt, and cheese are great sources of calcium, which is important for your baby's bones.\n\n5. **Healthy Fats**: Incorporate avocados, nuts, seeds, and olive oil for brain development.\n\nRemember to stay hydrated and enjoy small, frequent meals if that helps your appetite. Always consult with your doctor or a nutritionist for personalized advice. You're doing great!"}

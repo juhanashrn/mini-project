@@ -1,0 +1,120 @@
+**Prompt for Replit AI – UI Layout Update (Do Not Change Logic)**
+
+Update the existing web application UI to match the layout structure shown in the provided reference design.
+
+IMPORTANT CONSTRAINTS:
+
+* Do **NOT modify any backend logic, APIs, database connections, or existing functionality**.
+* Only modify **frontend layout, positioning of components, and UI structure**.
+* **Do not change the color palette**, typography, or styling system unless necessary for layout alignment.
+* Focus strictly on **layout structure, card placement, and section hierarchy**.
+
+---
+
+### 1. Homepage Layout
+
+Rebuild the homepage layout to follow the structure shown in the reference.
+
+**Top Navigation / Header Area**
+
+* Place an **Emergency SOS button at the top-right corner** of the page.
+* Display a greeting text:
+  `Hello, [Username]`
+* This greeting should dynamically show the logged-in user.
+
+**Weekly Summary Section**
+
+* Add a **small rectangular card component** displaying:
+
+  * Week information
+  * Key health summary metrics
+  * A short motivational quote
+
+
+**Recent Reports Section**
+
+* Below the summary cards, add a **Recent Reports section**.
+* This section must:
+
+  * Dynamically fetch data from the **Reports module**.
+  * Display reports as **cards or a list layout**.
+  * Each item should show basic report details (date, metrics summary, etc.).
+
+---
+
+### 2. Report Page
+
+The report page should maintain the **existing health graph without modification**.
+
+**Required Page Sections**
+
+1. Health Report Graph (no change required)
+2. Recent Records Section
+3. Add New Record Section
+
+**Add New Record Logic**
+
+* A record should **only appear in the Recent Records section after the user clicks Save**.
+* The UI should **not update records before saving**.
+
+**Metrics Calculation Layout**
+The reference design shows a **metrics calculation panel**.
+
+Implement the following behavior:
+
+* When **adding a new record**:
+
+  * Values are calculated dynamically from **hardware sensor inputs**.
+  * Metrics update according to the measured values.
+
+* When viewing **past reports**:
+
+  * Values should appear as **fixed calculated results**.
+  * There should be **no toggling or recalculation for past records**.
+
+Maintain the **same layout structure for both new and past reports**, but only the values change.
+
+---
+
+### 3. Daily Journal Page
+
+No changes are required.
+
+Keep the **existing layout, UI, and functionality exactly as they are**.
+
+---
+
+### 4. Profile Page
+
+Expand the profile page to include **more detailed user information**, following the reference layout.
+
+Add structured sections containing:
+
+* Full Name
+* Username
+* Email
+* Phone Number
+* Age
+* Gender
+* Address
+* Additional personal details if present in the reference.
+
+Display these fields using a **card-based or section-based layout**.
+
+The **footer is already correct and should remain unchanged**.
+
+---
+
+### 5. General UI Requirements
+
+* Maintain a **clean dashboard-style interface**.
+* Use **grid-based card layouts** to structure the UI.
+* Maintain proper **spacing and alignment between sections**.
+* Ensure the application is **fully responsive** for:
+
+  * Mobile
+  * Tablet
+  * Desktop
+
+
+

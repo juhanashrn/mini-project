@@ -1,0 +1,319 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K8:44:51 AM [express] serving on port 5000
+8:45:18 AM [express] POST /api/auth/login 200 in 2ms :: {"name":"Test User","email":"hello@exampl.com","password":"dhebfhvf","id":1,"age":null,"phone":null,"emergencyContact":null}
+8:46:06 AM [express] POST /api/auth/login 200 in 0ms :: {"name":"Test User","email":"hello@gmail.com","password":"sdjsbfjo","id":2,"age":null,"phone":null,"emergencyContact":null}
+8:46:55 AM [express] GET /api/reports 200 in 2ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null}]
+8:47:06 AM [express] POST /api/reports 201 in 1ms :: {"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null}
+8:47:06 AM [express] GET /api/reports 200 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null}]
+8:47:15 AM [express] GET /api/journals 200 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"}]
+8:53:19 AM [express] GET /api/reports 304 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null}]
+8:57:33 AM [express] GET /api/journals 304 in 0ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:34 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:01:17 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Reports.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:01:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Profile.tsx, /src/index.css[22m
+9:03:26 AM [express] POST /api/auth/login 200 in 0ms :: {"name":"Test User","email":"hello@exampl.com","password":"dhebfhvf","id":1,"age":null,"phone":null,"emergencyContact":null}
+9:03:27 AM [express] GET /api/reports 304 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null}]
+9:03:58 AM [express] POST /api/reports 201 in 0ms :: {"date":"Mar 14, 2026","time":"02:34 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/85","pressure":"127/85","heartRate":"71 bpm","temperature":"98.9°F","oxygenLevel":"99%","id":4,"userId":null}
+9:03:58 AM [express] GET /api/reports 200 in 0ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null},{"date":"Mar 14, 2026","time":"02:34 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/85","pressure":"127/85","heartRate":"71 bpm","temperature":"98.9°F","oxygenLevel":"99%","id":4,"userId":null}]
+9:04:05 AM [express] GET /api/journals 304 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"}]
+9:04:11 AM [express] POST /api/journals 201 in 0ms :: {"symptoms":"fgfh","severity":"Mild","notes":"fhgf","id":2,"userId":null,"date":"2026-03-14T09:04:11.489Z"}
+9:04:11 AM [express] GET /api/journals 200 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"},{"symptoms":"fgfh","severity":"Mild","notes":"fhgf","id":2,"userId":null,"date":"2026-03-14T09:04:11.489Z"}]
+9:05:14 AM [express] POST /api/journals 201 in 0ms :: {"symptoms":"gfhh","severity":"Mild","notes":"dfgrteikryujnbgfvdsa,,,,,,,,,,,,,,,,,,,,,,,,srhgaiaygfweyfibnbdf6weifh09stgjgeyroigihere9gye8hghdordug0ehrhgkleutr89[gyekrgje909ygiergr","id":3,"userId":null,"date":"2026-03-14T09:05:14.547Z"}
+9:05:14 AM [express] GET /api/journals 200 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"},{"symptoms":"fgfh","severity":"Mild","notes":"fhgf","id":2,"userId":null,"date":"2026-03-14T09:04:11.489Z"},{"symptoms":"gfhh","severity":"Mild","notes":"dfgrteikryujnbgfvdsa,,,,,,,,,,,,,,,,,,,,,,,,srhgaiaygfweyfibnbdf6weifh09stgjgeyroigihere9gye8hghdordug0ehrhgkleutr89[gyekrgje909ygiergr","id":3,"userId":null,"date":"2026-03-14T09:05:14.547Z"}]
+9:06:40 AM [express] PUT /api/profile 200 in 1ms :: {"name":"Test User","email":"hello@exampl.com","password":"dhebfhvf","id":1,"age":null,"phone":"","emergencyContact":""}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:13:49 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:14:38 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Reports.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:15:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Journal.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:15:18 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MobileContainer.tsx, /src/index.css[22m
+9:18:44 AM [express] POST /api/auth/signup 201 in 1ms :: {"name":"dd","email":"hello@gmail.com","password":"fdgszxdg","id":3,"age":null,"phone":null,"emergencyContact":null}
+9:18:45 AM [express] GET /api/reports 304 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null},{"date":"Mar 14, 2026","time":"02:34 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/85","pressure":"127/85","heartRate":"71 bpm","temperature":"98.9°F","oxygenLevel":"99%","id":4,"userId":null}]
+9:19:15 AM [express] POST /api/reports 201 in 1ms :: {"date":"Mar 14, 2026","time":"02:49 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"118/78","pressure":"118/78","heartRate":"74 bpm","temperature":"98.6°F","oxygenLevel":"97%","id":5,"userId":null}
+9:19:16 AM [express] GET /api/reports 200 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null},{"date":"Mar 14, 2026","time":"02:34 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/85","pressure":"127/85","heartRate":"71 bpm","temperature":"98.9°F","oxygenLevel":"99%","id":4,"userId":null},{"date":"Mar 14, 2026","time":"02:49 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"118/78","pressure":"118/78","heartRate":"74 bpm","temperature":"98.6°F","oxygenLevel":"97%","id":5,"userId":null}]
+9:19:22 AM [express] GET /api/journals 304 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"},{"symptoms":"fgfh","severity":"Mild","notes":"fhgf","id":2,"userId":null,"date":"2026-03-14T09:04:11.489Z"},{"symptoms":"gfhh","severity":"Mild","notes":"dfgrteikryujnbgfvdsa,,,,,,,,,,,,,,,,,,,,,,,,srhgaiaygfweyfibnbdf6weifh09stgjgeyroigihere9gye8hghdordug0ehrhgkleutr89[gyekrgje909ygiergr","id":3,"userId":null,"date":"2026-03-14T09:05:14.547Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:21:18 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Reports.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:21:27 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Reports.tsx, /src/index.css[22m [33m(x2)[39m
+9:24:50 AM [express] GET /api/journals 304 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-14T08:44:50.017Z"},{"symptoms":"fgfh","severity":"Mild","notes":"fhgf","id":2,"userId":null,"date":"2026-03-14T09:04:11.489Z"},{"symptoms":"gfhh","severity":"Mild","notes":"dfgrteikryujnbgfvdsa,,,,,,,,,,,,,,,,,,,,,,,,srhgaiaygfweyfibnbdf6weifh09stgjgeyroigihere9gye8hghdordug0ehrhgkleutr89[gyekrgje909ygiergr","id":3,"userId":null,"date":"2026-03-14T09:05:14.547Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:26:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BottomNav.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:26:57 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FloatingHelp.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:29:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Reports.tsx, /src/index.css[22m
+9:29:27 AM [express] POST /api/reports 201 in 1ms :: {"date":"Mar 14, 2026","time":"02:59 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/82","pressure":"127/82","heartRate":"72 bpm","temperature":"98.7°F","oxygenLevel":"98%","id":6,"userId":null}
+9:29:29 AM [express] GET /api/reports 200 in 0ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"3/14/2026","time":"02:17 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"122/82","pressure":"122/82","heartRate":"75","temperature":"98.6","oxygenLevel":"99%","id":3,"userId":null},{"date":"Mar 14, 2026","time":"02:34 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/85","pressure":"127/85","heartRate":"71 bpm","temperature":"98.9°F","oxygenLevel":"99%","id":4,"userId":null},{"date":"Mar 14, 2026","time":"02:49 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"118/78","pressure":"118/78","heartRate":"74 bpm","temperature":"98.6°F","oxygenLevel":"97%","id":5,"userId":null},{"date":"Mar 14, 2026","time":"02:59 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"120/80","testedValue":"127/82","pressure":"127/82","heartRate":"72 bpm","temperature":"98.7°F","oxygenLevel":"98%","id":6,"userId":null}]

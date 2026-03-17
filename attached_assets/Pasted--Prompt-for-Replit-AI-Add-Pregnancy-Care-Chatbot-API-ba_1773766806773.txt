@@ -1,0 +1,132 @@
+# Prompt for Replit AI – Add Pregnancy Care Chatbot (API-based)
+
+Add a **chatbot feature** to the existing web application.
+
+---
+
+## 🔒 Important Constraints
+
+* Do **NOT break existing UI, backend, or database**
+* Integrate chatbot as a **new feature/module**
+* Use an **external AI API (OpenAI or any available GPT-like API)**
+* Keep implementation **simple, modular, and maintainable**
+
+---
+
+# 1. Chatbot Purpose
+
+The chatbot should act as a **Pregnancy Care Assistant**.
+
+It should help users with:
+
+* Pregnancy-related doubts
+* General health guidance
+* Comfort tips
+* Basic explanations of health metrics (temperature, heart rate, etc.)
+
+⚠️ It should NOT provide strict medical diagnosis — only general guidance.
+
+---
+
+# 2. Chatbot UI (Frontend)
+
+Add a chatbot interface:
+
+### Placement:
+
+* Floating button (bottom-right corner) OR dedicated chat section
+
+### Features:
+
+* Chat window opens on click
+* Message bubbles:
+
+  * User messages (right side)
+  * Bot replies (left side)
+* Input box + send button
+* Scrollable chat area
+
+---
+
+# 3. Backend Chat API
+
+Create an endpoint:
+
+```
+POST /api/chat
+```
+
+### Request:
+
+```json
+{
+  "message": "User input"
+}
+```
+
+### Response:
+
+```json
+{
+  "reply": "Chatbot response"
+}
+```
+
+---
+
+# 4. AI Integration
+
+Use any available AI API:
+
+* Preferred: OpenAI GPT API
+* Alternative: any free/public chatbot API if available
+
+### System Prompt (IMPORTANT):
+
+Set chatbot behavior as:
+
+"You are a friendly and supportive pregnancy care assistant. You help users with pregnancy-related questions, comfort tips, and general health awareness. You explain things in simple language and provide safe, non-diagnostic advice."
+
+---
+
+# 5. Context Awareness (Important Enhancement)
+
+If possible, enhance chatbot to:
+
+* Use available **user health data (sensor values)**
+
+Example:
+
+* If heart rate is abnormal → chatbot can say:
+  "Your heart rate seems slightly low. It might be good to rest and consult a doctor if needed."
+
+---
+
+# 6. Integration with Existing App
+
+* Chatbot should NOT interfere with:
+
+  * Report system
+  * Hardware integration
+  * Existing pages
+
+* It should work as an **independent feature**
+
+---
+
+# 7. UI Behavior
+
+* Show typing indicator (optional)
+* Handle empty input safely
+* Prevent UI breaking on long messages
+* Ensure responsive design (mobile + desktop)
+
+---
+
+# 🎯 Final Goal
+
+* Add a **fully functional chatbot**
+* Connected to an **AI API**
+* Provides **pregnancy-related assistance**
+* Clean UI + smooth integration
+* Works alongside existing health monitoring system

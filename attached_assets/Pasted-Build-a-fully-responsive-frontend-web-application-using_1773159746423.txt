@@ -1,0 +1,207 @@
+Build a fully responsive frontend web application using React and Tailwind CSS.
+This project is frontend only (no backend). Use dummy data where required.
+
+Use basic neutral colors only such as white, gray, black, and light blue. Do not use any strong design theme because the color palette will be changed later.
+
+Focus on layout, structure, and component organization, not final styling.
+
+Use React Router for navigation and follow a mobile-first responsive design.
+
+Application Flow
+1. Landing Page (Get Started Page)
+
+Layout components:
+
+• Logo placeholder
+• App title
+• Short description
+• Get Started button
+
+Behavior:
+
+When the user clicks Get Started, navigate to the Login Page.
+
+2. Login Page
+
+Fields:
+
+• Email
+• Password
+
+Buttons:
+
+• Sign In
+• Create One (Sign Up link)
+
+Behavior:
+
+• Sign In → Navigate to Home Page
+• Create One → Navigate to Sign Up Page
+
+3. Sign Up Page
+
+Fields:
+
+• Name
+• Email
+• Password
+• Confirm Password
+
+Button:
+
+• Sign Up
+
+Behavior:
+
+After signup → Navigate to Home Page.
+
+4. Home Page
+
+Main sections:
+
+• Large SOS Button
+• Recent Reports section
+• Bottom Navigation Footer
+
+SOS Button
+
+Place a large circular SOS button in the center.
+
+Behavior:
+
+When clicked, open an Emergency Contact Modal.
+
+Modal contains:
+
+• Emergency contact name
+• Call button
+• Cancel button
+
+Actions:
+
+• Call button uses a tel: placeholder link
+• Cancel closes modal and returns to Home Page
+
+Recent Reports Section
+
+Display a few recent report cards.
+
+Behavior:
+
+Clicking this section navigates to the Reports Page.
+
+Footer Navigation
+
+Persistent bottom navigation with five icons:
+
+Home
+
+Reports
+
+Journal
+
+AI Chatbot
+
+Profile
+
+Interaction rule:
+
+When a user selects a page, the active icon slightly scales up to indicate the current page.
+
+Use a smooth transition animation.
+
+5. Reports Page
+
+This page displays health monitoring reports.
+
+Sections:
+
+Previous Reports
+
+Each report card contains:
+
+• Date
+• Time
+• Mother's Health
+• Baby's Health
+• Normal Value
+• Tested Value
+
+Example placeholder health parameters:
+
+• Pressure
+• Heart Rate
+• Temperature
+• Oxygen Level
+
+Use dummy values for now.
+
+Graph Section
+
+Include a simple graph component showing report history using dummy data.
+
+Add New Report
+
+Include a floating "+" button.
+
+Behavior:
+
+When clicked, display a new report card with placeholder hardware data.
+
+6. Journal Page
+
+This page allows users to record symptoms.
+
+Form fields:
+
+• Symptoms
+• Severity (dropdown or slider)
+• Additional Notes
+
+Button:
+
+• Submit
+
+Below the form, show previous journal entries as cards.
+
+7. AI Chatbot Page
+
+Create a placeholder page only.
+
+Content:
+
+Title: AI Assistant
+
+Text:
+
+"AI chatbot will be integrated here later using an external API."
+
+8. Profile Page
+
+Fields:
+
+• Name
+• Email
+• Age
+• Phone
+• Emergency Contact
+
+Features:
+
+• Edit button to update information.
+
+Floating Help Button
+
+Add a small floating 24×7 help button.
+
+This is UI only and does not require functionality.
+
+Technical Requirements
+
+Use:
+
+React
+Tailwind CSS
+React Router
+
+Use reusable components

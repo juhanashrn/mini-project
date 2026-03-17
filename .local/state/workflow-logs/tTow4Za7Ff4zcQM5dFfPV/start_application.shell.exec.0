@@ -1,0 +1,12 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K4:12:26 PM [express] serving on port 5000
+4:14:11 PM [express] POST /api/auth/login 200 in 2ms :: {"name":"Test User","email":"hello@gmail.com","password":"xxzcxx","id":1,"age":null,"phone":null,"emergencyContact":null}
+4:14:15 PM [express] GET /api/reports 200 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null}]
+4:14:34 PM [express] GET /api/sensor-data/latest 200 in 1ms :: {"temperature":36.8,"heartRate":75,"movement":1,"timestamp":"2026-03-17T16:12:25.595Z"}
+4:14:36 PM [express] POST /api/reports 201 in 1ms :: {"date":"Mar 17, 2026","time":"09:44 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"36.5–37.5°C / 60–100 bpm","testedValue":"36.80°C / 75 bpm","pressure":"75","heartRate":"75","temperature":"36.80","oxygenLevel":"1","id":3,"userId":null}
+4:14:36 PM [express] GET /api/reports 200 in 1ms :: [{"date":"2023-10-01","time":"08:00 AM","mothersHealth":"Good","babysHealth":"Normal","normalValue":"120/80","testedValue":"118/79","pressure":"118/79","heartRate":"75","temperature":"98.6","oxygenLevel":"99","id":1,"userId":null},{"date":"2023-10-05","time":"09:30 AM","mothersHealth":"Fair","babysHealth":"Normal","normalValue":"120/80","testedValue":"125/82","pressure":"125/82","heartRate":"80","temperature":"98.8","oxygenLevel":"98","id":2,"userId":null},{"date":"Mar 17, 2026","time":"09:44 PM","mothersHealth":"Good","babysHealth":"Active","normalValue":"36.5–37.5°C / 60–100 bpm","testedValue":"36.80°C / 75 bpm","pressure":"75","heartRate":"75","temperature":"36.80","oxygenLevel":"1","id":3,"userId":null}]
+4:15:27 PM [express] GET /api/journals 200 in 1ms :: [{"symptoms":"Mild nausea","severity":"Low","notes":"Felt a bit dizzy in the morning, but improved after eating.","id":1,"userId":null,"date":"2026-03-17T16:12:25.589Z"}]
+4:15:47 PM [express] POST /api/auth/signup 201 in 1ms :: {"name":"iio","email":"fueg@gmial.com","password":"rte","id":2,"age":null,"phone":null,"emergencyContact":null}
